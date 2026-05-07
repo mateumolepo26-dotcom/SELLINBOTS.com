@@ -1,0 +1,9 @@
+flask
+flask_sqlalchemy
+flask_bcrypt
+pyjwt
+python-dotenv
+flask-limiter
+gunicorn
+requests
+cryptography
